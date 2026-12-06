@@ -1,0 +1,6 @@
+[user]
+	name = Joaquin Kovacs
+	email = joaquin16-source@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
